@@ -1,68 +1,19 @@
-Executive Profile
+<div align="center">
+  <img src="profile.jpg" alt="Dr. Philip Omondi Onyango" width="180" style="border-radius: 50%;" />
+  <h1>Dr. Philip Omondi Onyango, PhD</h1>
+  <h3>Melissopalynologist &amp; Honey Authentication Expert | Apiculture Value Chain &amp; Forensic Palynology Consultant</h3>
+  <p><em>Precision microscopic pollen analysis bridging East African apiculture with global standards for honey authentication, legal trace evidence, and value-chain traceability.</em></p>
+  <p>
+    <strong>Location:</strong> Kisumu / Nakuru, Kenya &nbsp;|&nbsp;
+    <strong>Affiliation:</strong> Department of Botany &amp; Herbarium, Maseno University<br />
+    <strong>Email:</strong> philiponyango1@gmail.com &nbsp;|&nbsp;
+    <strong>WhatsApp:</strong> +254 723 551 914 &nbsp;|&nbsp;
+    <strong>Data Analytics Portfolio:</strong> <a href="https://github.io">philiponyango1-cloud.github.io</a>
+  </p>
 
-I am a Melissopalynologist, Forensic Palynologist, and Apiculture Value Chain Consultant specializing in the botanical and geographical authentication of East African honeys, floral resource mapping, palynological systematics, and botanical trace evidence. Whether certifying honey for export compliance, mapping regional bee-forage calendars to boost hive yields, resolving plant classifications via microscopic morphometrics, or analyzing trace evidence for forensic investigations, my work turns complex biological material into clear, defensible scientific data. By integrating classical microscopy (Erdtman/Reitsima acetolysis and ICBB / Louveaux et al. protocols) with ISO-compliant sensory profiling and multivariate statistics, I help exporters, laboratories, conservation programs, and legal teams verify origin and combat adulteration.
+  <br />
 
-Featured Research & Technical Repositories
-
-
-Repository & Project Focus	Key Empirical Deliverables	Explore Repository
-1. Eastern Mau Pollen Reference Atlas
-	Voucher-backed acetolysed pollen reference collection (76 taxa, 400X–1000X) and complete taxonomic identification key (a – x2).	View Pollen Atlas →
-2. Kenyan Honey Authentication & Origin
-	Quantitative spectrum profiling (13,500 grains across 27 batches), Maurizio purity validation, 8 authenticated unifloral honeys, PCA & Ward Cluster modeling.	View Honey Authentication →
-3. Apiculture Value-Chain & Floral Calendar
-	Field inventory of 86 melliferous species across 36 families, 6 newly recorded regional forage taxa, and a 12-month bloom & harvest calendar.	View Floral Calendar →
-4. ISO Sensory Profiling & Palynotaxonomy
-	Trained-panel ISO QDA sensory profiling (Odour Persistence = 1.00) and quantitative pollen morphometrics across 17 Indigofera species (R² = 0.893).	View Sensory & Systematics →
-
-Featured Research & Technical RepositoriesExport to Sheets
-
-Collaboration & Consulting Services
-
-
-Open for Laboratory Consulting, Export Certification, Research Collaboration & Technical Advisory
-
-Available for partnerships with honey exporters, food-safety laboratories, conservation NGOs, legal/forensic investigators, and academic research consortia across East Africa and internationally.
-• Direct Email: philiponyango1@gmail.com
-• WhatsApp / Direct Consultation: +254 723 551 914
-• Cross-Portfolio Link (Data Analytics & Quantitative Modeling): https://philiponyango1-cloud.github.io
-
-1. Honey Authentication & Quality Certification
-
-• Botanical & Geographic Origin Verification: Quantitative pollen spectrum analysis (500-grain counts and Maurizio density classification) against Codex Alimentarius (2001), EU Council Directive 2001/110/EC, and COMESA/FDHS 002:2004 standards.
-• Monofloral vs. Multifloral Grading: Standardized pollen frequency counts (predominant >45%, secondary 16–45%, important minor 3–15%, and minor <3% taxa) to substantiate premium monofloral labeling (Acacia, Croton, Eucalyptus, Cordia, Albizia).
-• Adulteration & Filtration Screening: Microscopic detection of over-filtration, foreign pollen contamination, or origin mislabeling.
-
-2. Apiculture Value-Chain & Bee Forage Consulting
-
-• Regional Bee Forage Mapping: Belt-transect surveys identifying key nectar and pollen-producing flora across East African ecological zones to guide apiary siting and seasonal hive management.
-• Pollen Trap & Sediment Profiling: Comparative analysis of corbicular pollen pellets and honey sediment to evaluate colony nutrition, niche breadth, and floral resource gaps.
-• Beekeeper & Extension Training: Practical workshops on sample collection, 12-month floral calendars, post-harvest quality control, and hive-to-market traceability.
-
-3. Forensic Palynology & Legal Trace Evidence
-
-• Environmental & Geographic Provenance: Microscopic recovery and taxonomic identification of pollen assemblages from soil, dust, textiles, or botanical debris to link samples to specific habitats or locations.
-• Voucher-Backed Reference Standards: Strict chain-of-custody documentation supported by GPS-referenced herbarium specimens and permanent acetolyzed reference slides.
-
-4. Plant Taxonomy, Palynological Systematics & Herbarium Curation
-
-• Palynotaxonomic & Morphometric Delimitation: Using quantitative pollen morphometrics (Polar axis, Equatorial diameter, \(P/E\) ratios, allometric regression) and multi-state qualitative character coding to resolve species complexes.
-• Voucher-Backed Herbarium Curation: Field collection, pressing, mounting, accessioning, and authoritative identification of vascular plants anchored by curatorial leadership at the Maseno University Herbarium.
-
-Peer-Reviewed Research Publications
-
-Full citation index available on Google Scholar.
-
-Melissopalynology, Honey Authentication & Apiculture
-
-1. Onyango, P. (2019). Authentication of honey samples from Eastern Mau forest Kenya by principal component analysis and cluster analysis of quantitative melissopalynological variables. International Journal of Recent Research in Life Sciences, Vol. 6(2), pp. 1–7.
-2. Onyango, P. (2019). Melissopalynological determination of the pollen density, botanical origin and Ogiek honey types in Eastern Mau forest, Kenya. International Journal of Advances in Scientific Research and Engineering, Vol. 5(7), pp. 156–165.
-3. Onyango, P. O. (2019). Spatio-temporal variation and similarity index of the pollen types from melissopalynology of Eastern Mau Apis mellifera Linn. Ogiek honeys, Kenya. International Journal of Engineering Technology Research and Management, Vol. 3(3), pp. 1–10.
-4. Onyango, P. (2019). Organoleptic characterisation of unifloral honeys from Eastern Mau beekeepers. International Journal of Engineering Technology Research and Management, Vol. 3(7), pp. 1–10.
-5. Onyango, P., Regina, N., Opande, G., & Sikolia, F. (2019). Melissopalynological determination of frequency of occurrence and Shannon Weaver Index of pollen types, Apis mellifera L. niche amplitude, and geographical origin of Ogiek honeys in Eastern Mau, Kenya. International Journal of Research and Analytical Reviews, Vol. 6(1), pp. 515–521. (Indexed via Google Scholar)
-6. Onyango, P., Regina, N., Opande, G., & Sikolia, F. (2019). Seasonal availability and floral calendar of Apis mellifera nectar and pollen forage in Eastern Mau. International Journal of Life Sciences Research, Vol. 7(1), pp. 88–97.
-7. Onyango, P., Regina, N., Opande, G., & Sikolia, F. (2019). Inventory, reward value and diversity of Apis mellifera nectariferous and polleniferous forage in Eastern Mau forest, Kenya. International Journal of Scientific and Research Publications, Vol. 9(2), pp. 55–65.
-
-Palynology, Plant Taxonomy & Phytopathology
-
-8. Onyango, P., Regina, N., & Opande, G. (2017). Validation of hierarchical cluster solutions based on quantitative pollen characters of some Indigofera Linn. species. International Journal of Life Sciences Research, Vol. 5(4), pp. 37–44.
+  | **`14,180+`** Pollen Grains Analyzed | **`103`** Plant Species Profiled | **`93`** Reference Taxa Curated | **`12`** Peer-Reviewed Publications |
+  | :---: | :---: | :---: | :---: |
+  | *13,500 honey grains + 680 morphometric grains* | *86 bee-forage flora + 17 Indigofera taxa* | *Voucher-backed 100X–1000X slide atlas* | *Melissopalynology, taxonomy &amp; forensics* |
+</div>
