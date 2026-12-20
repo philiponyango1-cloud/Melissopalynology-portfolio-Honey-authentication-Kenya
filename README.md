@@ -13,9 +13,25 @@
 
   <br />
 
-  | **`14,180+`** Pollen Grains Analyzed | **`103`** Plant Species Profiled | **`93`** Reference Taxa Curated | **`12`** Peer-Reviewed Publications |
-  | :---: | :---: | :---: | :---: |
-  | *13,500 honey grains + 680 morphometric grains* | *86 bee-forage flora + 17 Indigofera taxa* | *Voucher-backed 100X–1000X slide atlas* | *Melissopalynology, taxonomy &amp; forensics* |
+    <table align="center">
+    <thead>
+      <tr>
+        <th align="center"><strong>14,180+</strong> Pollen Grains Analyzed</th>
+        <th align="center"><strong>103</strong> Plant Species Profiled</th>
+        <th align="center"><strong>93</strong> Reference Taxa Curated</th>
+        <th align="center"><strong>12</strong> Peer-Reviewed Publications</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td align="center"><em>13,500 honey grains + 680 morphometric grains</em></td>
+        <td align="center"><em>86 bee-forage flora + 17 Indigofera taxa</em></td>
+        <td align="center"><em>Voucher-backed 100X–1000X slide atlas</em></td>
+        <td align="center"><em>Melissopalynology, taxonomy &amp; forensics</em></td>
+      </tr>
+    </tbody>
+  </table>
+
 </div>
 
 ---
