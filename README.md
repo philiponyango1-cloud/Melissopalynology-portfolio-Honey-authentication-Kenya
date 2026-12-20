@@ -17,6 +17,7 @@
   | :---: | :---: | :---: | :---: |
   | *13,500 honey grains + 680 morphometric grains* | *86 bee-forage flora + 17 Indigofera taxa* | *Voucher-backed 100X–1000X slide atlas* | *Melissopalynology, taxonomy &amp; forensics* |
 </div>
+
 ---
 
 ## Executive Profile
@@ -26,12 +27,12 @@ I am a **Melissopalynologist, Forensic Palynologist, and Apiculture Value Chain 
 
 ## Featured Research &amp; Technical Repositories
 
-| Repository &amp; Project Focus | Key Empirical Deliverables | Explore Repository |
+| Repository &amp; Project Focus | Key Empirical Deliverables | Explore Live Page |
 | :--- | :--- | :--- |
-| **1. Eastern Mau Pollen Reference Atlas** | Voucher-backed acetolysed pollen reference collection (**76 taxa, 400X–1000X**) and complete taxonomic identification key (`a` – `x2`). | [View Pollen Atlas →](https://github.com) |
-| **2. Kenyan Honey Authentication &amp; Origin** | Quantitative spectrum profiling (**13,500 grains across 27 batches**), Maurizio purity validation, **8 authenticated unifloral honeys**, PCA &amp; Ward Cluster modeling. | [View Honey Authentication →](https://github.com) |
-| **3. Apiculture Value-Chain &amp; Floral Calendar** | Field inventory of **86 melliferous species across 36 families**, 6 newly recorded regional forage taxa, and a **12-month bloom &amp; harvest calendar**. | [View Floral Calendar →](https://github.com) |
-| **4. ISO Sensory Profiling &amp; Palynotaxonomy** | Trained-panel ISO QDA sensory profiling (**Odour Persistence = 1.00**) and quantitative pollen morphometrics across **17 *Indigofera* species** (`R² = 0.893`). | [View Sensory &amp; Systematics →](https://github.com) |
+| **1. Eastern Mau Pollen Reference Atlas** | Voucher-backed acetolysed pollen reference collection (**76 taxa, 400X–1000X**) and complete taxonomic identification key (`a` – `x2`). | [View Pollen Atlas →](https://github.io) |
+| **2. Kenyan Honey Authentication &amp; Origin** | Quantitative spectrum profiling (**13,500 grains across 27 batches**), Maurizio purity validation, **8 authenticated unifloral honeys**, PCA &amp; Ward Cluster modeling. | [View Honey Authentication →](https://github.io) |
+| **3. Apiculture Value-Chain &amp; Floral Calendar** | Field inventory of **86 melliferous species across 36 families**, 6 newly recorded regional forage taxa, and a **12-month bloom &amp; harvest calendar**. | [View Floral Calendar →](https://github.io) |
+| **4. ISO Sensory Profiling &amp; Palynotaxonomy** | Trained-panel ISO QDA sensory profiling (**Odour Persistence = 1.00**) and quantitative pollen morphometrics across **17 *Indigofera* species** (`R² = 0.893`). | [View Sensory &amp; Systematics →](https://github.io) |
 
 ---
 
@@ -41,7 +42,7 @@ I am a **Melissopalynologist, Forensic Palynologist, and Apiculture Value Chain 
 > Available for partnerships with **honey exporters, food-safety laboratories, conservation NGOs, legal/forensic investigators, and academic research consortia** across East Africa and internationally.
 > * **Direct Email:** philiponyango1@gmail.com
 > * **WhatsApp / Direct Consultation:** +254 723 551 914
-> * **Cross-Portfolio Link (Data Analytics &amp; Quantitative Modeling):** [https://github.io](https://github.io)
+> * **Cross-Portfolio Link (Data Analytics &amp; Quantitative Modeling):** [philiponyango1-cloud.github.io](https://github.io)
 
 ### 1. Honey Authentication &amp; Quality Certification
 * **Botanical &amp; Geographic Origin Verification:** Quantitative pollen spectrum analysis (500-grain counts and Maurizio density classification) against **Codex Alimentarius (2001)**, **EU Council Directive 2001/110/EC**, and **COMESA/FDHS 002:2004** standards.
@@ -78,6 +79,3 @@ I am a **Melissopalynologist, Forensic Palynologist, and Apiculture Value Chain 
 ### Palynology, Plant Taxonomy &amp; Phytopathology
 8. **Onyango, P.**, Regina, N., &amp; Opande, G. (2017). [*Validation of hierarchical cluster solutions based on quantitative pollen characters of some Indigofera Linn. species.*](https://researchpublish.com) International Journal of Life Sciences Research, Vol. 5(4), pp. 37–44.
 9. **Onyango, P.**, Opande, G., &amp; Regina, N. (2017). *Implications of pollen character state coding and their diagnostic value in the determination of taxonomic resemblance among some Indigofera Linn. species.* International Journal of Life Sciences Research, Vol. 5(3), pp. 107–115. *(Indexed via [Google Scholar](https://google.com))*
-10. Opande, G., Dida, M., **Onyango, P.**, &amp; Wesonga, C. (2017). [*Incidences and severity of maize ear rot disease in Western Kenya.*](https://innspub.net) International Journal of Biosciences, Vol. 11(2), pp. 136–143.
-11. Opande, G., Dida, M., **Onyango, P.**, &amp; Wesonga, C. (2017). [*Evaluation and response of selected maize genotypes to Stenocarpella maydis in Maseno farm, Maseno (Kenya).*](https://innspub.net) International Journal of Biosciences, Vol. 11(2), pp. 170–175.
-12. Sikolia, S. F., &amp; **Onyango, P.** (2015). [*Numerical assessment of variable importance in palynological characterisation of some Indigofera Linn. species at Maseno University Herbarium.*](https://questjournals.org) Journal of Research and Agriculture and Animal Sciences, 3(7), 11–17.
