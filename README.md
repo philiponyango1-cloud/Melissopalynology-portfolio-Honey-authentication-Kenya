@@ -3,7 +3,7 @@
 <h1>Dr. Philip Omondi Onyango, PhD</h1>
 <h3>Melissopalynologist &amp; Honey Authentication Expert | Apiculture Value Chain &amp; Forensic Palynology Consultant</h3>
 <p><em>Precision microscopic pollen analysis bridging East African apiculture with global standards for honey authentication, legal trace evidence, and value-chain traceability.</em></p>
-<p><strong>Location:</strong> Kisumu / Nakuru, Kenya | <strong>Affiliation:</strong> Department of Botany &amp; Herbarium, Maseno University<br /><strong>Email:</strong> philiponyango1@gmail.com | <strong>WhatsApp:</strong> +254 723 551 914 | <strong>Data Analytics Portfolio:</strong> <a href="https://philiponyango1-cloud.github.io">philiponyango1-cloud.github.io</a></p>
+<p><strong>Location:</strong> Kisumu / Nakuru, Kenya | <strong>Affiliation:</strong> Department of Botany &amp; Herbarium, Maseno University<br /><strong>Email:</strong> philiponyango1@gmail.com | <strong>WhatsApp:</strong> +254 723 551 914 | <strong>Data Analytics Portfolio:</strong> <a href="/">philiponyango1-cloud.github.io</a></p>
 <table align="center">
 <thead>
 <tr>
@@ -38,29 +38,29 @@ I am a **Melissopalynologist, Forensic Palynologist, and Apiculture Value Chain 
 <tr>
 <th align="left">Repository &amp; Project Focus</th>
 <th align="left">Key Empirical Deliverables</th>
-<th align="left">Explore Repository &amp; Key Files</th>
+<th align="left">Explore Live Page</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td><strong>1. Eastern Mau Pollen Reference Atlas</strong></td>
 <td>Voucher-backed acetolysed pollen reference collection (<strong>76 taxa, 400X–1000X</strong>) and complete taxonomic identification key (<code>a</code> – <code>x2</code>).</td>
-<td><a href="https://github.com/philiponyango1-cloud/eastern-mau-pollen-reference-atlas">View Repository →</a><br /><small>• <a href="https://github.com/philiponyango1-cloud/eastern-mau-pollen-reference-atlas/tree/main">Pollen Atlas &amp; Taxonomic Files</a></small></td>
+<td><a href="/eastern-mau-pollen-reference-atlas/">View Live Page →</a></td>
 </tr>
 <tr>
-<td><strong>2. Kenyan Honey Authentication &amp; Origin</strong></td>
+<td><strong>2. Kenya Honey Authentication &amp; Origin</strong></td>
 <td>Quantitative spectrum profiling (<strong>13,500 grains across 27 batches</strong>), Maurizio purity validation, <strong>8 authenticated unifloral honeys</strong>, PCA &amp; Ward Cluster modeling.</td>
-<td><a href="https://github.com/philiponyango1-cloud/kenya-honey-authentication-origin">View Repository →</a><br /><small>• <a href="https://github.com/philiponyango1-cloud/kenya-honey-authentication-origin/blob/main/Dendrogram_from_Cluster_Analysis_of_27_Honey_Samples_from_Eastern_Mau_Forest.png">Cluster Dendrogram</a><br />• <a href="https://github.com/philiponyango1-cloud/kenya-honey-authentication-origin/blob/main/Scree_Plot_of_Components_Against_Eigenvalues.png">PCA Scree Plot</a></small></td>
+<td><a href="/kenya-honey-authentication-origin/">View Live Page →</a></td>
 </tr>
 <tr>
 <td><strong>3. Apiculture Value-Chain &amp; Floral Calendar</strong></td>
 <td>Field inventory of <strong>86 melliferous species across 36 families</strong>, 6 newly recorded regional forage taxa, and a <strong>12-month bloom &amp; harvest calendar</strong>.</td>
-<td><a href="https://github.com/philiponyango1-cloud/apiculture-value-chain-floral-calendar">View Repository →</a></td>
+<td><a href="/apiculture-value-chain-floral-calendar/">View Live Page →</a></td>
 </tr>
 <tr>
 <td><strong>4. ISO Sensory Profiling &amp; Palynotaxonomy</strong></td>
 <td>Trained-panel ISO QDA sensory profiling (<strong>Odour Persistence = 1.00</strong>) and quantitative pollen morphometrics across <strong>17 <em>Indigofera</em> species</strong> (<code>R² = 0.893</code>).</td>
-<td><a href="https://philiponyango1-cloud.github.io/iso-sensory-profiling-palynotaxonomy/">View Live Page →</a><br /><small>• <a href="https://github.com/philiponyango1-cloud/iso-sensory-profiling-palynotaxonomy/blob/main/Pollen_Atlas_and_Taxonomic_Key_of_17_Indigofera_Species.pdf">17 Indigofera Pollen Atlas (PDF)</a><br />• <a href="https://github.com/philiponyango1-cloud/iso-sensory-profiling-palynotaxonomy/blob/main/ISO_Sensory_Panel_Calibration_and_Reference_Standards.pdf">ISO Calibration Standards (PDF)</a></small></td>
+<td><a href="/iso-sensory-profiling-palynotaxonomy/">View Live Page →</a></td>
 </tr>
 </tbody>
 </table>
@@ -72,7 +72,7 @@ I am a **Melissopalynologist, Forensic Palynologist, and Apiculture Value Chain 
 > ### Open for Laboratory Consulting, Export Certification, Research Collaboration &amp; Technical Advisory
 > Available for partnerships with **honey exporters, food-safety laboratories, conservation NGOs, legal/forensic investigators, and academic research consortia** across East Africa and internationally.
 > * **Direct Email:** philiponyango1@gmail.com | **WhatsApp:** +254 723 551 914
-> * **Cross-Portfolio Link (Data Analytics &amp; Quantitative Modeling):** [philiponyango1-cloud.github.io](https://philiponyango1-cloud.github.io)
+> * **Cross-Portfolio Link (Data Analytics &amp; Quantitative Modeling):** [philiponyango1-cloud.github.io](/)
 
 ### 1. Honey Authentication &amp; Quality Certification
 * **Botanical &amp; Geographic Origin Verification:** Quantitative pollen spectrum analysis (500-grain counts and Maurizio density classification) against **Codex Alimentarius (2001)**, **EU Council Directive 2001/110/EC**, and **COMESA/FDHS 002:2004** standards.
@@ -115,7 +115,8 @@ I am a **Melissopalynologist, Forensic Palynologist, and Apiculture Value Chain 
 
 ---
 
-## Direct Contact &amp; Inquiries
+## Direct Contact & Inquiries
 * **Email:** philiponyango1@gmail.com | **WhatsApp:** +254 723 551 914
 * **Live Portfolio Hub:** [philiponyango1-cloud.github.io/Melissopalynology-portfolio-Honey-authentication-Kenya](/Melissopalynology-portfolio-Honey-authentication-Kenya/)
 * **Data Analytics Portfolio:** [philiponyango1-cloud.github.io](/)
+* 
