@@ -28,11 +28,12 @@ I am a **Melissopalynologist, Forensic Palynologist, and Apiculture Value Chain 
 ## Featured Research &amp; Technical Repositories
 
 | Repository &amp; Project Focus | Key Empirical Deliverables | Explore Live Page |
+| :--- | :--- | :--- |
+| **1. Eastern Mau Pollen Reference Atlas** | Voucher-backed acetolysed pollen reference collection (**76 taxa, 400X–1000X**) and complete taxonomic identification key (`a` – `x2`). | [View Pollen Atlas →](../eastern-mau-pollen-reference-atlas/) |
+| **2. Kenyan Honey Authentication &amp; Origin** | Quantitative spectrum profiling (**13,500 grains across 27 batches**), Maurizio purity validation, **8 authenticated unifloral honeys**, PCA &amp; Ward Cluster modeling. | [View Honey Authentication →](../kenyan-honey-authentication-origin/) |
+| **3. Apiculture Value-Chain &amp; Floral Calendar** | Field inventory of **86 melliferous species across 36 families**, 6 newly recorded regional forage taxa, and a **12-month bloom &amp; harvest calendar**. | [View Floral Calendar →](../apiculture-value-chain-floral-calendar/) |
+| **4. ISO Sensory Profiling &amp; Palynotaxonomy** | Trained-panel ISO QDA sensory profiling (**Odour Persistence = 1.00**) and quantitative pollen morphometrics across **17 *Indigofera* species** (`R² = 0.893`). | [View Sensory &amp; Systematics →](../iso-sensory-profiling-palynotaxonomy/) |
 
-| **1. Eastern Mau Pollen Reference Atlas** | Voucher-backed acetolysed pollen reference collection (**76 taxa, 400X–1000X**) and complete taxonomic identification key (`a` – `x2`). | [View Pollen Atlas →](https://github.io) |
-| **2. Kenyan Honey Authentication &amp; Origin** | Quantitative spectrum profiling (**13,500 grains across 27 batches**), Maurizio purity validation, **8 authenticated unifloral honeys**, PCA &amp; Ward Cluster modeling. | [View Honey Authentication →](https://github.io) |
-| **3. Apiculture Value-Chain &amp; Floral Calendar** | Field inventory of **86 melliferous species across 36 families**, 6 newly recorded regional forage taxa, and a **12-month bloom &amp; harvest calendar**. | [View Floral Calendar →](https://github.io) |
-| **4. ISO Sensory Profiling &amp; Palynotaxonomy** | Trained-panel ISO QDA sensory profiling (**Odour Persistence = 1.00**) and quantitative pollen morphometrics across **17 *Indigofera* species** (`R² = 0.893`). | [View Sensory &amp; Systematics →](https://github.io) |
 
 ---
 
